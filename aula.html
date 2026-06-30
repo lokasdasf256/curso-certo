@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Aulas dos cursos da plataforma Curso Certo." />
+    <title>Aulas | Curso Certo</title>
+    <link rel="stylesheet" href="cssjs/style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <a class="brand-link" href="index.html" aria-label="Página inicial do Curso Certo">
+          Curso Certo <span aria-hidden="true">✓</span>
+        </a>
+        <button class="icon-button" data-notification-button type="button" aria-label="Abrir notificações">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path>
+            <path d="M10 21h4"></path>
+          </svg>
+        </button>
+      </header>
+
+      <div class="page-content lesson-page">
+        <a class="back-link" href="cursos.html">
+          <span aria-hidden="true">←</span> Voltar aos cursos
+        </a>
+
+        <section class="course-overview" aria-labelledby="coursePageTitle">
+          <div class="course-overview-top">
+            <span class="course-current-label">Curso em andamento</span>
+            <span class="course-progress-badge" id="courseProgressBadge">25% concluído</span>
+          </div>
+          <h1 id="coursePageTitle">Informática Básica</h1>
+          <p id="courseDescription">Aprenda a usar o computador e as principais ferramentas digitais.</p>
+
+          <div class="course-progress-info">
+            <span>Seu progresso</span>
+            <strong id="lessonProgressText">3 de 12 aulas</strong>
+          </div>
+          <div class="progress-track" id="courseProgressTrack" role="progressbar" aria-label="Progresso das aulas" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25">
+            <span class="progress-fill lesson-progress-fill" id="lessonProgressBar"></span>
+          </div>
+        </section>
+
+        <section class="lesson-player" aria-labelledby="currentLessonTitle">
+          <div class="video-screen">
+            <div class="video-labels">
+              <span id="currentLessonNumber">Aula 4</span>
+              <span id="currentLessonDuration">14 minutos</span>
+            </div>
+
+            <button class="play-button" id="playLessonButton" type="button" aria-label="Reproduzir aula">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="m9 6 8 6-8 6z"></path>
+              </svg>
+            </button>
+            <span class="video-status">Aula pronta para começar</span>
+          </div>
+
+          <div class="lesson-details">
+            <span class="now-watching">Agora assistindo</span>
+            <h2 id="currentLessonTitle">Organizando arquivos e pastas</h2>
+            <p id="lessonCourseName">Curso: Informática Básica</p>
+
+            <button class="complete-lesson-button" id="completeLessonButton" type="button">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="m8 12 2.5 2.5L16 9"></path>
+              </svg>
+              <span>Marcar como concluída</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="course-content-section" aria-labelledby="lessonsTitle">
+          <header class="course-content-header">
+            <div>
+              <span class="section-kicker">Plano de estudos</span>
+              <h2 id="lessonsTitle">Módulos do curso</h2>
+            </div>
+            <span class="module-count" id="moduleCount">3 módulos</span>
+          </header>
+
+          <div class="module-list" id="moduleList"></div>
+        </section>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegação principal">
+        <a class="nav-button" href="perfil.html">
+          <img src="img/perfil.svg" alt="" aria-hidden="true" />
+          <span>Perfil</span>
+        </a>
+        <a class="nav-button" href="index.html">
+          <img src="img/menu.svg" alt="" aria-hidden="true" />
+          <span>Menu</span>
+        </a>
+        <a class="nav-button active" href="cursos.html" aria-current="page">
+          <img src="img/aula.svg" alt="" aria-hidden="true" />
+          <span>Aula</span>
+        </a>
+      </nav>
+    </main>
+
+    <script src="cssjs/app.js"></script>
+  </body>
+</html>
